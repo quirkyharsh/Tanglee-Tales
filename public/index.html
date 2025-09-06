@@ -1,0 +1,427 @@
+<html lang="en"><head><style>body {transition: opacity ease-in 0.2s; } 
+body[unresolved] {opacity: 0; display: block; overflow: hidden; position: relative; } 
+</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CozyStitch - Handcrafted Crochet Creations</title>
+    <link rel="stylesheet" href="styles.css">
+<style>
+            @keyframes slideIn {
+                from { transform: translateX(100%); opacity: 0; }
+                to { transform: translateX(0); opacity: 1; }
+            }
+        </style></head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">🧶</span>
+                <span class="logo-text">CozyStitch</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#shop" class="nav-link">Shop</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="cart-icon">🛒 (1)</div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero" style="display: block;">
+        <div class="hero-content">
+            <div class="heart-icon">❤️</div>
+            <h1>Handcrafted <span class="highlight-orange">with Love</span></h1>
+            <h2 class="subtitle">Crochet Creations</h2>
+            <p class="hero-text">
+                Discover our collection of beautifully handmade crochet items.<br>
+                From cozy blankets to adorable toys, each piece is crafted with<br>
+                care and attention to detail.
+            </p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Shop Collection →</button>
+                <button class="btn btn-secondary">Our Story ✨</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products Section -->
+    <section id="featured" class="featured-products" style="display: none;">
+        <div class="container">
+            <h2 class="section-title">Featured Creations</h2>
+            <p class="section-subtitle">Handpicked favorites that our customers love most</p>
+            
+            <div class="products-grid">
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="sale-badge">Sale</div>
+                        <div class="placeholder-image">📷</div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Baby Items</span>
+                        <h3 class="product-name">Cozy Baby Blanket</h3>
+                        <div class="product-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="rating-count">(12)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$45</span>
+                            <span class="original-price">$60</span>
+                        </div>
+                        <button class="btn btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image">📷</div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Toys</span>
+                        <h3 class="product-name">Handmade Amigurumi Bear</h3>
+                        <div class="product-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="rating-count">(8)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$28</span>
+                        </div>
+                        <button class="btn btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image">📷</div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Clothing</span>
+                        <h3 class="product-name">Chunky Knit Scarf</h3>
+                        <div class="product-rating">
+                            <span class="stars">⭐⭐⭐⭐</span>
+                            <span class="rating-count">(16)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$35</span>
+                        </div>
+                        <button class="btn btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="placeholder-image">📷</div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Home Decor</span>
+                        <h3 class="product-name">Decorative Plant Pot Cover</h3>
+                        <div class="product-rating">
+                            <span class="stars">⭐⭐⭐⭐⭐</span>
+                            <span class="rating-count">(6)</span>
+                        </div>
+                        <div class="product-price">
+                            <span class="current-price">$22</span>
+                        </div>
+                        <button class="btn btn-add-cart">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="view-all-container">
+                <button class="btn btn-secondary">View All Products →</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shop by Category Section -->
+    <section id="categories" class="shop-categories" style="display: none;">
+        <div class="container">
+            <h2 class="section-title">Shop by Category</h2>
+            <p class="section-subtitle">Find the perfect handmade piece for every occasion</p>
+            
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-icon">🎁</div>
+                    <h3>Toys</h3>
+                    <p>Adorable amigurumi and plush toys</p>
+                    <span class="item-count">25+ Items</span>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">❤️</div>
+                    <h3>Clothing</h3>
+                    <p>Cozy sweaters, scarves, and accessories</p>
+                    <span class="item-count">40+ Items</span>
+                </div>
+
+                <div class="category-card">
+                    <div class="category-icon">🏠</div>
+                    <h3>Home Decor</h3>
+                    <p>Beautiful pieces for your living space</p>
+                    <span class="item-count">30+ Items</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials" style="display: none;">
+        <div class="container">
+            <h2 class="section-title">What Our Customers Say</h2>
+            <p class="section-subtitle">Read the love letters from our happy customers</p>
+            
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"The quality is absolutely incredible! My daughter loves her new amigurumi unicorn, and I'm amazed by the attention to detail."</p>
+                    <div class="customer-info">
+                        <strong>Sarah Johnson</strong>
+                        <span>Portland, OR</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"Bought a baby blanket as a gift and it was perfect. The colors are so soft and the craftsmanship is outstanding."</p>
+                    <div class="customer-info">
+                        <strong>Michael Chen</strong>
+                        <span>Seattle, WA</span>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="stars">⭐⭐⭐⭐⭐</div>
+                    <p class="testimonial-text">"I've ordered multiple items and each one exceeds my expectations. The love and care put into each piece really shows."</p>
+                    <div class="customer-info">
+                        <strong>Emma Rodriguez</strong>
+                        <span>Austin, TX</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Custom Orders Section -->
+    <section id="custom-orders" class="custom-orders" style="display: none;">
+        <div class="container">
+            <div class="custom-icon">😊</div>
+            <h2 class="section-title">Custom Orders Welcome</h2>
+            <p class="section-text">
+                Have something special in mind? We love creating custom pieces that are<br>
+                perfectly tailored to your vision. From personalized colors to unique<br>
+                designs, let's bring your ideas to life.
+            </p>
+            <button class="btn btn-primary">Start Your Custom Order →</button>
+        </div>
+    </section>
+
+    <!-- Shop Page (Initially Hidden) -->
+    <section id="shop" class="shop-page" style="display: none;">
+        <div class="container">
+            <div class="shop-header">
+                <div class="filters-sidebar">
+                    <h3>Filters</h3>
+                    
+                    <div class="filter-group">
+                        <h4>Search</h4>
+                        <input type="text" placeholder="Search products..." class="search-input">
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Category</h4>
+                        <select class="filter-select">
+                            <option>All Products</option>
+                            <option>Baby Items</option>
+                            <option>Toys</option>
+                            <option>Clothing</option>
+                            <option>Home Decor</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Color</h4>
+                        <select class="filter-select">
+                            <option>All Colors</option>
+                            <option>White</option>
+                            <option>Pink</option>
+                            <option>Blue</option>
+                            <option>Yellow</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <h4>Price Range</h4>
+                        <select class="filter-select">
+                            <option>All Prices</option>
+                            <option>Under $25</option>
+                            <option>$25 - $50</option>
+                            <option>Over $50</option>
+                        </select>
+                    </div>
+
+                    <button class="btn btn-secondary clear-filters">Clear All Filters</button>
+                </div>
+
+                <div class="shop-content">
+                    <div class="shop-controls">
+                        <span class="results-count">8 products found</span>
+                        <select class="sort-select">
+                            <option>Sort by Name</option>
+                            <option>Sort by Price</option>
+                            <option>Sort by Rating</option>
+                        </select>
+                    </div>
+
+                    <div class="shop-products-grid">
+                        <div class="product-card" style="transform: translateY(0px);">
+                            <div class="product-image">
+                                <div class="wishlist-btn">❤️</div>
+                                <div class="placeholder-image">📷</div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Clothing</span>
+                                <h3 class="product-name">Chunky Knit Scarf</h3>
+                                <div class="product-rating">
+                                    <span class="stars">⭐⭐⭐⭐</span>
+                                    <span class="rating-count">(16)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$35</span>
+                                </div>
+                                <button class="btn btn-add-cart">🛒 Add to Cart</button>
+                            </div>
+                        </div>
+
+                        <div class="product-card" style="transform: translateY(0px);">
+                            <div class="product-image">
+                                <div class="wishlist-btn">❤️</div>
+                                <div class="placeholder-image">📷</div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Baby</span>
+                                <h3 class="product-name">Cozy Baby Blanket</h3>
+                                <div class="product-rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-count">(12)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$45</span>
+                                    <span class="original-price">$60</span>
+                                </div>
+                                <button class="btn btn-add-cart">🛒 Add to Cart</button>
+                            </div>
+                        </div>
+
+                        <div class="product-card" style="transform: translateY(0px);">
+                            <div class="product-image">
+                                <div class="wishlist-btn">❤️</div>
+                                <div class="placeholder-image">📷</div>
+                            </div>
+                            <div class="product-info">
+                                <span class="product-category">Clothing</span>
+                                <h3 class="product-name">Cozy Cardigan</h3>
+                                <div class="product-rating">
+                                    <span class="stars">⭐⭐⭐⭐⭐</span>
+                                    <span class="rating-count">(7)</span>
+                                </div>
+                                <div class="product-price">
+                                    <span class="current-price">$68</span>
+                                </div>
+                                <button class="btn btn-add-cart">🛒 Add to Cart</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Page (Initially Hidden) -->
+    <section id="about" class="about-page" style="display: none;">
+        <div class="container">
+            <div class="about-icon">🧶</div>
+            <h2 class="section-title">Our Story</h2>
+            <p class="section-text">
+                Learn about our passion for crochet, meet our<br>
+                talented artisans, and discover the love and care<br>
+                that goes into every handmade piece.
+            </p>
+            <p class="coming-soon">This page is coming soon! Continue exploring our crochet<br>collection while we work on this feature.</p>
+            <button class="btn btn-primary">← Back to Home</button>
+        </div>
+    </section>
+
+    <!-- Contact Page (Initially Hidden) -->
+    <section id="contact" class="contact-page" style="display: none;">
+        <div class="container">
+            <div class="contact-icon">🧶</div>
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-text">
+                Get in touch with us for custom orders, questions<br>
+                about our products, or just to share your love for<br>
+                handmade crochet items.
+            </p>
+            <p class="coming-soon">This page is coming soon! Continue exploring our crochet<br>collection while we work on this feature.</p>
+            <button class="btn btn-primary">← Back to Home</button>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🧶</span>
+                        <span class="logo-text">CozyStitch</span>
+                    </div>
+                    <p class="footer-description">
+                        Handcrafted with love, our crochet creations bring<br>
+                        warmth and joy to your life. Each piece tells a story of<br>
+                        comfort, creativity, and attention to detail.
+                    </p>
+                    <div class="newsletter">
+                        <h4>Stay Updated</h4>
+                        <div class="newsletter-form">
+                            <input type="email" placeholder="Enter your email">
+                            <button class="btn btn-primary">Subscribe</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                        <li><a href="#cart">Cart</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <div class="contact-info">
+                        <p>✉️ hello@cozystitch.com</p>
+                        <p>📞 +1 (555) 123-4567</p>
+                        <p>📍 Brooklyn, NY</p>
+                    </div>
+                    <div class="social-section">
+                        <h4>Follow Us</h4>
+                        <div class="social-links">
+                            <span class="social-icon">📘</span>
+                            <span class="social-icon">📷</span>
+                            <span class="social-icon">🐦</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body></html>
